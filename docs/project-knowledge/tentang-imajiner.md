@@ -1,0 +1,2 @@
+imajiner merupakan penyedia jasa pembuatan website profesional. lihat website imajiner.id untuk konteks lebih jelas.
+saya mau buat konten video motion yang tugasnya memberikan insight dan edukasi buat audience. tidak salesy, to the point, menarik untuk dilihat, tidak judging, mengajari, atau merendahkan siapa pun. tugas video ini adalah untuk show don't tell, menunjukkan expertise dari message dan juga kualitas video. tidak boleh AI slop
