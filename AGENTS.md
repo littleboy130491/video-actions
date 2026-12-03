@@ -5,6 +5,8 @@ to what standard, and how**. The code is only the means. Before writing anything
 1. this file, 2. **`docs/method.md` — the production method that produced our approved videos (required)**,
 3. the format guide for the job (`docs/formats/`), 4. `docs/lessons.md`, 5. `docs/review-checklist.md`.
 The README only covers the renderer/CLI.
+Also read **`docs/project-knowledge/`** (playbooks, minimum quality standard, per-project lessons, Figma-first workflow;
+index in its README). Where it conflicts with this file, `docs/project-knowledge/workflow-figma-first.md` wins.
 
 ## 1. What this repo is for
 
@@ -31,7 +33,9 @@ otherwise.
 
 ## 3. Non-negotiable rules (learned the hard way — each one came from owner feedback)
 
-1. **Figma is READ-ONLY.** Only read tools (get_metadata, get_design_context, get_variable_defs, get_screenshot,
+1. **Figma: existing pages/nodes are READ-ONLY.** *(Updated 1 Dec 2026, see `docs/project-knowledge/workflow-figma-first.md`:
+   for Figma sources, animation is built in a NEW page of the same file by cloning nodes; existing pages/nodes are never
+   edited, moved or deleted. The old wording follows for reference.)* Only read tools (get_metadata, get_design_context, get_variable_defs, get_screenshot,
    download_assets). Never create pages, frames or anything in a client's file. The video is built outside Figma.
 2. **No caption/label overlays** ("01 Visual direction", top-left titles) unless asked. On-screen text is design
    content or deliberate kinetic type only.
