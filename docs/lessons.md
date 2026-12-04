@@ -7,6 +7,7 @@
 | Bima Sakti Bahari | design timelapse | Skyscanner (owner: too similar to AKR) | same grammar, ocean palette | bsb |
 | BYGY / Be Best | design timelapse | Naver "2022 in keywords" | product-photo hook burst, light Figma-like one-take, brief as motion slide, desktop→tablet→mobile, Home scroll | bygy |
 | TeAM (Telematika) | design timelapse | Obys Showreel 2024 | live-site preloader + curtain opening with hero video, dark canvas one-take, pages in a row as in Figma, Home scroll with hero video | tam |
+| Sharprindo / Shark | design timelapse (Figma motion) | owner ref: "Bento Cards" Figma tutorial short | combination: bento opening + bento design system → light-canvas Home timelapse with dives into bento detail cards (counter, hover state) → pages piston | Figma (templates/figma) |
 | Imajiner promo | motion ad | (owner direction: minimalist luxury) | kinetic type hook, masonry portfolio, 4 benefit vignettes, stat punches | imj |
 
 ## Owner feedback that became rules
@@ -17,6 +18,9 @@
 - Other pages: never cropped in width; meaningful arrangement; smooth transition into the ending.
 - Ending: Home flat and full, scrolling (not resizing), live hero video when the site has one.
 - Faithfulness: use the real site's fonts, hero video and layered images (the ssgid ship is a PNG over the sea video).
+- Page build must read as a sped-up real design process: every element caused by a visible action (draw, place, type/paste, Alt-drag duplicate, smart-guide align, fill change). Nothing appears by itself.
+- Detail moments = dive from the page element into a bento close-up and back to the same, now finished, element. Counters use the site's real style and count every integer.
+- Opening/brief: no client name title, no "MODEL …" line, no size/gap pills in the design system (logo only inside a brand tile).
 - Promo: text never over images; plain/gradient luxury look; but keep energetic camera transitions.
 - Portfolio: no flicker, no cheap carousel → masonry with elegant parallax.
 - Stats: one by one, like punches, big, readable labels.

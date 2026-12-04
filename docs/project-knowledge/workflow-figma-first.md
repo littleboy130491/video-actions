@@ -39,3 +39,6 @@ Rekonstruksi HTML (`design/final.html`) **hanya untuk section yang dipakai di sc
 
 - Video dari sumber URL live (tanpa Figma) tetap mengikuti `claude/playbook-sumber-url-live.md`.
 - Project pertama yang terkena aturan ini: MICO LAW (Margono-Ismawan & Co), 1 Des 2026. Video ini awalnya dimulai dengan workflow lama (rekonstruksi HTML).
+- Resep API motion, gotcha (auto-layout, fill VIDEO, track fills), dan helper siap tempel: `pelajaran-sharprindo-figma-motion.md` + `templates/figma/motion-helpers.js` (3–4 Des 2026).
+- Build halaman di Figma = **timelapse proses**: setiap elemen muncul lewat aksi desainer yang terlihat (gambar kotak → taruh gambar → ketik/paste → duplikasi Alt-drag → smart guide → ubah fill). Jangan slide/fade sendiri.
+- Rest state harus rapi: overlay/slab/kursor tersembunyi atau di luar frame saat timeline tidak diputar (owner membuka page-nya).
