@@ -22,6 +22,7 @@ Paths inside these docs still say `claude/<name>.md` (their old location in the 
 2. `standar-minimum-video.md` (minimum bar, known gaps, set an improvement target in SPEC).
 3. `playbook-video-timelapse.md` (+ `playbook-sumber-url-live.md` if the source is a live URL).
 4. `pelajaran-kisai-art-led.md` when the client has strong artwork/photos.
+   `pelajaran-sharprindo-figma-motion.md` for any Figma-motion project (API recipes, gotchas, owner rules on timelapse build and detail dives); reuse `../../templates/figma/motion-helpers.js`.
 5. `../lessons.md` and `../review-checklist.md`.
 
 ## Keeping this folder current
