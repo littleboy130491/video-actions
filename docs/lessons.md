@@ -18,7 +18,9 @@
 - Other pages: never cropped in width; meaningful arrangement; smooth transition into the ending.
 - Ending: Home flat and full, scrolling (not resizing), live hero video when the site has one.
 - Faithfulness: use the real site's fonts, hero video and layered images (the ssgid ship is a PNG over the sea video).
-- Page build must read as a sped-up real design process: every element caused by a visible action (draw, place, type/paste, Alt-drag duplicate, smart-guide align, fill change). Nothing appears by itself.
+- Page build must read as a sped-up real design process: every element caused by a visible, meaningful action on REAL content (place real image, type/paste real text, draw section bg in its real colour, Alt-drag duplicate, smart-guide align, styling fill change). Nothing appears by itself, and NO grey placeholder/wireframe boxes.
+- A component designed in a detail dive is the one used on the page when the camera returns (build one → dive → return with it placed → then duplicate). States (hover etc.) must match the design exactly (only the element that is hovered in the design shows hover).
+- Outro: Drive "Outro Reels Terbaru - compressed.mp4" (id 1fzk38Xs4YjyEz8y_KnFPJQRvL5YgzSG_); trim its first 0.85 s of white so the logo comes in right after the white slab.
 - Detail moments = dive from the page element into a bento close-up and back to the same, now finished, element. Counters use the site's real style and count every integer.
 - Opening/brief: no client name title, no "MODEL …" line, no size/gap pills in the design system (logo only inside a brand tile).
 - Promo: text never over images; plain/gradient luxury look; but keep energetic camera transitions.
